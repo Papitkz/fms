@@ -1,0 +1,2314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Extract and Export Options as CSV</title>
+</head>
+<body>
+    <select id="mySelect">
+        <option value="000">000 :
+            図面全部
+           </option>
+            <option value="002">002 :
+            スペック依頼
+           </option>
+           <option value="003">003 :
+            CAD
+           </option>
+           <option value="004">004 :
+            カラー配置図
+           </option>
+           <option value="005">005 :
+            カラーパース
+           </option>
+           <option value="006">006 :
+            CAD図面(お客様用)
+           </option>
+           <option value="008">008 :
+            下書き図面
+           </option>
+           <option value="009">009 :
+            CAD（昔の資料）
+           </option>
+           <option value="010">010 :
+            カラー配置図
+           </option>
+           <option value="011">011 :
+            カラーパース
+           </option>
+           <option value="016">016 :
+            標準電気図面
+           </option>
+           <option value="017">017 :
+            電気図面
+           </option>
+           <option value="018">018 :
+            提案電気図面
+           </option>
+           <option value="019">019 :
+            因幡電機HEMS回路図面
+           </option>
+           <option value="039">039 :
+            邸別仕様書
+           </option>
+           <option value="040">040 :
+            外壁タイルポイント表
+           </option>
+           <option value="042">042 :
+            ハウスプレゼンテーション
+           </option>
+           <option value="073">073 :
+            見付け
+           </option>
+           <option value="076">076 :
+            見付面積表
+           </option>
+           <option value="089">089 :
+            洋室建具オプション工事一覧表
+           </option>
+           <option value="090">090 :
+            ポーチ（テラス）オプション工事一覧表
+           </option>
+           <option value="091">091 :
+            雪止め金具オプション拾い表
+           </option>
+           <option value="111">111 :
+            ソリッドウッドパネル（杉腰板）オプション工事一覧表
+           </option>
+           <option value="126">126 :
+            和室オプション拾い表
+           </option>
+           <option value="127">127 :
+            オプション表一覧
+           </option>
+           <option value="128">128 :
+            積算チェックリスト
+           </option>
+           <option value="140">140 :
+            カラーパースtmp
+           </option>
+           <option value="146">146 :
+            カラーパースtmp
+           </option>
+           <option value="161">161 :
+            電気図面連絡表
+           </option>
+           <option value="162">162 :
+            エアコン負荷計算表
+           </option>
+           <option value="163">163 :
+            標準電気メモ
+           </option>
+           <option value="164">164 :
+            内装打合せシート
+           </option>
+           <option value="171">171 :
+            最終電気メモ
+           </option>
+           <option value="185">185 :
+            IKコート納入依頼書
+           </option>
+           <option value="190">190 :
+            縦貼り・目地確認用カラー立面図
+           </option>
+           <option value="201">201 :
+            設備シート
+           </option>
+           <option value="202">202 :
+            外部シート
+           </option>
+           <option value="203">203 :
+            画像入り仕様書
+           </option>
+           <option value="204">204 :
+            施工連絡表（設計）
+           </option>
+           <option value="207">207 :
+            インテリア施工連絡表
+           </option>
+           <option value="209">209 :
+            営業本部回答票
+           </option>
+           <option value="210">210 :
+            雨どい
+           </option>
+           <option value="211">211 :
+            壁量・小屋裏換気計算書等【設計用】
+           </option>
+           <option value="212">212 :
+            土台・梁伏せ図【設計用】
+           </option>
+           <option value="213">213 :
+            基礎図面（金物入り）【設計用】
+           </option>
+           <option value="214">214 :
+            N値計算書
+           </option>
+           <option value="215">215 :
+            金物図【設計用】
+           </option>
+           <option value="216">216 :
+            柱・筋違入図面
+           </option>
+           <option value="217">217 :
+            性能表示構造計算書【設計用】
+           </option>
+           <option value="218">218 :
+            インテリア取付指示書
+           </option>
+           <option value="220">220 :
+            長期優良住宅認定申請図書（一式）
+           </option>
+           <option value="221">221 :
+            設計住宅性能評価申請図書（一式）
+           </option>
+           <option value="222">222 :
+            低炭素建築物認定申請図書（一式）
+           </option>
+           <option value="223">223 :
+            長期優良住宅認定申請図書（変更）
+           </option>
+           <option value="224">224 :
+            設計住宅性能評価申請図書（変更）
+           </option>
+           <option value="225">225 :
+            低炭素建築物認定申請図書（変更）
+           </option>
+           <option value="230">230 :
+            日影図
+           </option>
+           <option value="231">231 :
+            天空図
+           </option>
+           <option value="232">232 :
+            鳥瞰図
+           </option>
+           <option value="233">233 :
+            断面図
+           </option>
+           <option value="234">234 :
+            展開図
+           </option>
+           <option value="235">235 :
+            特別変更依頼
+           </option>
+           <option value="239">239 :
+            設計住宅性能評価書
+           </option>
+           <option value="242">242 :
+            壁パネル写真
+           </option>
+           <option value="243">243 :
+            生コン納入依頼書
+           </option>
+           <option value="252">252 :
+            エコポイント対象住宅証明依頼書
+           </option>
+           <option value="280">280 :
+            売買契約書（太陽光発電）
+           </option>
+           <option value="281">281 :
+            契約書（補助金関連）
+           </option>
+           <option value="282">282 :
+            補助金申込受理決定通知書
+           </option>
+           <option value="283">283 :
+            補助金交付決定通知書
+           </option>
+           <option value="284">284 :
+            床暖房パネル加工用図面
+           </option>
+           <option value="298">298 :
+            現況図（CADデータ）
+           </option>
+           <option value="300">300 :
+            原図
+           </option>
+           <option value="301">301 :
+            発注明細(797にコンバート未使用)
+           </option>
+           <option value="302">302 :
+            木拾い明細
+           </option>
+           <option value="303">303 :
+            板金
+           </option>
+           <option value="304">304 :
+            銘木
+           </option>
+           <option value="305">305 :
+            免震
+           </option>
+           <option value="306">306 :
+            オリジナル建具
+           </option>
+           <option value="307">307 :
+            ソリッドウッドパネル
+           </option>
+           <option value="308">308 :
+            巾木
+           </option>
+           <option value="309">309 :
+            廻り縁
+           </option>
+           <option value="310">310 :
+            土台・梁伏せ　母屋
+           </option>
+           <option value="311">311 :
+            根太
+           </option>
+           <option value="312">312 :
+            床暖房
+           </option>
+           <option value="313">313 :
+            土間断熱材
+           </option>
+           <option value="314">314 :
+            気密用床パネル
+           </option>
+           <option value="315">315 :
+            2階床パネル
+           </option>
+           <option value="316">316 :
+            気密用パネル（壁）
+           </option>
+           <option value="317">317 :
+            スペーサ－パネル
+           </option>
+           <option value="318">318 :
+            垂木
+           </option>
+           <option value="319">319 :
+            軒天サイディング
+           </option>
+           <option value="320">320 :
+            バルコニー床ユニット
+           </option>
+           <option value="321">321 :
+            バルコニー腰壁ユニット
+           </option>
+           <option value="322">322 :
+            外壁タイルパネル
+           </option>
+           <option value="323">323 :
+            バルコニー手摺りユニット
+           </option>
+           <option value="324">324 :
+            石割図
+           </option>
+           <option value="325">325 :
+            気密用パネル（１Ｆ床）
+           </option>
+           <option value="326">326 :
+            気密用パネル（桁上）
+           </option>
+           <option value="327">327 :
+            胴縁施工図
+           </option>
+           <option value="328">328 :
+            杭伏図
+           </option>
+           <option value="330">330 :
+            野地割付図面
+           </option>
+           <option value="331">331 :
+            妻防火パネル割付図面
+           </option>
+           <option value="332">332 :
+            金物図面【工事用】
+           </option>
+           <option value="333">333 :
+            スピーカーレイアウト図
+           </option>
+           <option value="334">334 :
+            筋違い・下地指示図面
+           </option>
+           <option value="335">335 :
+            リフォーム最終施工図面
+           </option>
+           <option value="336">336 :
+            リフォーム最終施工仕様書（内部外部仕上げ表）
+           </option>
+           <option value="337">337 :
+            リフォーム施工情報一覧（リフォームアフター記録(C616）
+           </option>
+           <option value="338">338 :
+            リフォーム耐震診断資料
+           </option>
+           <option value="339">339 :
+            リフォーム各種補助金申請資料
+           </option>
+           <option value="340">340 :
+            リフォーム工事完成承認書（残工事確認書）(C-611)
+           </option>
+           <option value="341">341 :
+            表札発注書
+           </option>
+           <option value="342">342 :
+            太陽光保証書
+           </option>
+           <option value="343">343 :
+            PV単線結線図
+           </option>
+           <option value="344">344 :
+            目地位置図
+           </option>
+           <option value="345">345 :
+            垂木レイアウト
+           </option>
+           <option value="346">346 :
+            カーテン内法寸法チェックリスト 
+           </option>
+           <option value="347">347 :
+            断面図
+           </option>
+           <option value="354">354 :
+            プラン前調査チェックシート
+           </option>
+           <option value="355">355 :
+            特別運搬費見積依頼シート（積算Gからの返信分）
+           </option>
+           <option value="357">357 :
+            CAD依頼書
+           </option>
+           <option value="358">358 :
+            CAD依頼（特急用）
+           </option>
+           <option value="373">373 :
+            ダクト経路図
+           </option>
+           <option value="384">384 :
+            室内循環フード「確認書」
+           </option>
+           <option value="395">395 :
+            お客様支給品（エアコン）確認シート
+           </option>
+           <option value="404">404 :
+            業者一覧
+           </option>
+           <option value="412">412 :
+            プレゼン博士用データ
+           </option>
+           <option value="413">413 :
+            測定点位置図
+           </option>
+           <option value="422">422 :
+            エアコン納品依頼書
+           </option>
+           <option value="423">423 :
+            床暖房エアコン納品依頼書
+           </option>
+           <option value="424">424 :
+            吊り上げ重量制限指示図面
+           </option>
+           <option value="431">431 :
+            エアコン商品注文書
+           </option>
+           <option value="433">433 :
+            CAD依頼（枠組）
+           </option>
+           <option value="434">434 :
+            CAD依頼（特別：軸組）
+           </option>
+           <option value="435">435 :
+            CAD依頼（特別：枠組）
+           </option>
+           <option value="437">437 :
+            斜線検討図面
+           </option>
+           <option value="451">451 :
+            照明仕様書（打合せ用）
+           </option>
+           <option value="454">454 :
+            パンフレット図
+           </option>
+           <option value="455">455 :
+            ゾーン分け対応表
+           </option>
+           <option value="458">458 :
+            照明見積・注文書
+           </option>
+           <option value="459">459 :
+            電気図面（電力会社申請用）
+           </option>
+           <option value="462">462 :
+            申請用PV単線結線図
+           </option>
+           <option value="467">467 :
+            アフター参照用カーテン一覧
+           </option>
+           <option value="469">469 :
+            低炭素建築物：基本方針関係資料
+           </option>
+           <option value="475">475 :
+            測定点プロット図
+           </option>
+           <option value="478">478 :
+            オリジナルHEMS回路図面
+           </option>
+           <option value="491">491 :
+            積算チェックリスト（確認印入り）
+           </option>
+           <option value="500">500 :
+            建築地案内図
+           </option>
+           <option value="501">501 :
+            お客様承認済配置図
+           </option>
+           <option value="502">502 :
+            生産管理表
+           </option>
+           <option value="503">503 :
+            土台配送調査表
+           </option>
+           <option value="504">504 :
+            配送時注意事項
+           </option>
+           <option value="505">505 :
+            エアコン仕上表
+           </option>
+           <option value="506">506 :
+            PV雪止め図 
+           </option>
+           <option value="507">507 :
+            パネル梱包図 
+           </option>
+           <option value="508">508 :
+            ジョイント防水資材使用量目安一覧 
+           </option>
+           <option value="509">509 :
+            太陽光電気工事確認書 
+           </option>
+           <option value="510">510 :
+            オリジナルソーラーカーポート図 
+           </option>
+           <option value="514">514 :
+            デザイン表札加工指示書
+           </option>
+           <option value="515">515 :
+            バルコニーWPC・タイル割付図
+           </option>
+           <option value="516">516 :
+            リモコンニッチ指示書（監督用）
+           </option>
+           <option value="517">517 :
+            HEMS機器制御機器部材一覧 
+           </option>
+           <option value="518">518 :
+            電気ユニット配線図
+           </option>
+           <option value="519">519 :
+            全量買取幹線確認シート
+           </option>
+           <option value="520">520 :
+            外皮性能計算書
+           </option>
+           <option value="521">521 :
+            外皮求積図
+           </option>
+           <option value="522">522 :
+            稟議書（総務用）
+           </option>
+           <option value="523">523 :
+            軸組図
+           </option>
+           <option value="524">524 :
+            一次エネルギー消費量
+           </option>
+           <option value="525">525 :
+            アンカーボルト図面
+           </option>
+           <option value="526">526 :
+            現場造作バルコニー　勾配根太レイアウト図
+           </option>
+           <option value="527">527 :
+            ウレタン現場吹付け図
+           </option>
+           <option value="528">528 :
+            鉄骨梁伏せ図
+           </option>
+           <option value="529">529 :
+            リモコンニッチ図
+           </option>
+           <option value="530">530 :
+            一次エネルギー消費量関係
+           </option>
+           <option value="531">531 :
+            鉄骨組立図
+           </option>
+           <option value="532">532 :
+            リモコン高さ指示書
+           </option>
+           <option value="533">533 :
+            i-cube天井パネル写真
+           </option>
+           <option value="534">534 :
+            腰壁ジョイントタイル
+           </option>
+           <option value="535">535 :
+            構造標準仕様書（一式）
+           </option>
+           <option value="536">536 :
+            鉄骨詳細図
+           </option>
+           <option value="537">537 :
+            WPCウッドデッキ
+           </option>
+           <option value="538">538 :
+            基礎図面(Sタイプ申請用)
+           </option>
+           <option value="539">539 :
+            レベル調整材割付図
+           </option>
+           <option value="540">540 :
+            デザインルーバー
+           </option>
+           <option value="541">541 :
+            地盤補強工法の検討(Sタイプ)
+           </option>
+           <option value="542">542 :
+            鉄骨梁伏図（建方用）
+           </option>
+           <option value="543">543 :
+            下地ユニット
+           </option>
+           <option value="544">544 :
+            アーチウォール取付位置
+           </option>
+           <option value="545">545 :
+            基礎図面（申請用）
+           </option>
+           <option value="547">547 :
+            ウッドデッキ手摺
+           </option>
+           <option value="548">548 :
+            PVブラケット図
+           </option>
+           <option value="551">551 :
+            基礎スペーサー
+           </option>
+           <option value="552">552 :
+            A61-2_一次エネルギー消費量
+           </option>
+           <option value="553">553 :
+            A61-3_BELS判定シート
+           </option>
+           <option value="554">554 :
+            A61-4_ゼロエネ相当計算書
+           </option>
+           <option value="555">555 :
+            進入経路及び工事車両駐車位置図
+           </option>
+           <option value="556">556 :
+            分電盤仕様依頼書
+           </option>
+           <option value="557">557 :
+            A05-2_低炭素設計内容説明書
+           </option>
+           <option value="558">558 :
+            A65-2_仕様書(低炭素)
+           </option>
+           <option value="559">559 :
+            後材配送調査表
+           </option>
+           <option value="560">560 :
+            A15_TY1(1).構造用求積図(建物)
+           </option>
+           <option value="561">561 :
+            A15_TY1(2.)建築面積、床面積
+           </option>
+           <option value="562">562 :
+            HCU／HUエコヌクール経路図
+           </option>
+           <option value="563">563 :
+            配置図（承認印なし）
+           </option>
+           <option value="564">564 :
+            TDタイルパネル分納依頼書
+           </option>
+           <option value="565">565 :
+            軸組アーバンルーフ
+           </option>
+           <option value="566">566 :
+            免震基礎断面図（申請用）
+           </option>
+           <option value="567">567 :
+            免震基礎断面図（施工用）
+           </option>
+           <option value="568">568 :
+            ジョイントタイル総枚数
+           </option>
+           <option value="569">569 :
+            （お客様CD用）設計住宅性能評価書
+           </option>
+           <option value="570">570 :
+            （お客様CD用）BELS評価書
+           </option>
+           <option value="571">571 :
+            グレードアップ下見図面
+           </option>
+           <option value="572">572 :
+            グレードアップ施工図面
+           </option>
+           <option value="573">573 :
+            壁パネル合板立面図
+           </option>
+           <option value="574">574 :
+            外断熱層詳細図
+           </option>
+           <option value="575">575 :
+            畳内法施工指示書
+           </option>
+           <option value="576">576 :
+            2020展示場耐震GU
+           </option>
+           <option value="577">577 :
+            タイル業者様　支給部材一覧
+           </option>
+           <option value="578">578 :
+            A14-1 CY.平面図
+           </option>
+           <option value="579">579 :
+            【追加・変更用】発注明細書
+           </option>
+           <option value="580">580 :
+            造作FRP
+           </option>
+           <option value="581">581 :
+            鳥よけモジュールカバー割付図
+           </option>
+           <option value="582">582 :
+            鳥よけモジュールカバー拾い一覧
+           </option>
+           <option value="583">583 :
+            雨どい（展示場改修）
+           </option>
+           <option value="584">584 :
+            アルミ笠木割付図（展示場改修）
+           </option>
+           <option value="585">585 :
+            資材帳票（展示場改修）
+           </option>
+           <option value="586">586 :
+            生コン納入目安
+           </option>
+           <option value="587">587 :
+            2020展示場GU拾い
+           </option>
+           <option value="589">589 :
+            軒天見切り
+           </option>
+           <option value="590">590 :
+            確認申請用図面-1
+           </option>
+           <option value="591">591 :
+            アルミニウム破風加工指示図
+           </option>
+           <option value="592">592 :
+            アルミニウム破風割付図
+           </option>
+           <option value="593">593 :
+            破風板金後材配送
+           </option>
+           <option value="594">594 :
+            軒天水切り
+           </option>
+           <option value="595">595 :
+            A61_一次エネルギー消費量(低炭素)
+           </option>
+           <option value="596">596 :
+            [保険同等]引受承諾書
+           </option>
+           <option value="597">597 :
+            屋根葺き材の検討
+           </option>
+           <option value="598">598 :
+            構造計算書整合チェック
+           </option>
+           <option value="599">599 :
+            電設資材(配線器具)明細一覧
+           </option>
+           <option value="601">601 :
+            立面図（発注用図面）
+           </option>
+           <option value="602">602 :
+            平面図（発注用図面）
+           </option>
+           <option value="603">603 :
+            加工依頼契約書
+           </option>
+           <option value="605">605 :
+            仕上表全部
+           </option>
+           <option value="606">606 :
+            施工連絡表
+           </option>
+           <option value="607">607 :
+            水道図面
+           </option>
+           <option value="608">608 :
+            基礎図面
+           </option>
+           <option value="609">609 :
+            電気施工図面
+           </option>
+           <option value="610">610 :
+            覚書書類
+           </option>
+           <option value="611">611 :
+            免震鉄骨図面
+           </option>
+           <option value="612">612 :
+            仕上表基本情報
+           </option>
+           <option value="613">613 :
+            内部仕上表
+           </option>
+           <option value="614">614 :
+            外部仕上表
+           </option>
+           <option value="615">615 :
+            設備仕上表
+           </option>
+           <option value="616">616 :
+            収納仕上表
+           </option>
+           <option value="617">617 :
+            詳細一覧（HRDアップロード分）
+           </option>
+           <option value="618">618 :
+            ＣＡＤ依頼書
+           </option>
+           <option value="619">619 :
+            電気連絡・特記
+           </option>
+           <option value="620">620 :
+            その他
+           </option>
+           <option value="621">621 :
+            柱筋違入図面
+           </option>
+           <option value="622">622 :
+            石割図
+           </option>
+           <option value="623">623 :
+            基礎工事指示書
+           </option>
+           <option value="624">624 :
+            基礎断熱材
+           </option>
+           <option value="625">625 :
+            ３階建用基礎断面図
+           </option>
+           <option value="626">626 :
+            免震用基礎断面図
+           </option>
+           <option value="627">627 :
+            免震クリアランス確認書
+           </option>
+           <option value="628">628 :
+            水道設備図面（設備詳細図）
+           </option>
+           <option value="629">629 :
+             ユニット製品帳票
+           </option>
+           <option value="630">630 :
+            構造図面（土台・梁伏せ・母屋）
+           </option>
+           <option value="631">631 :
+            金物
+           </option>
+           <option value="632">632 :
+            垂木
+           </option>
+           <option value="633">633 :
+            オリジナル建具
+           </option>
+           <option value="634">634 :
+            インテリア指示書
+           </option>
+           <option value="635">635 :
+            根太
+           </option>
+           <option value="636">636 :
+            筋違い間柱／ルーフィせ
+           </option>
+           <option value="637">637 :
+            廻り縁
+           </option>
+           <option value="638">638 :
+            巾木
+           </option>
+           <option value="639">639 :
+            ソリッドパネル
+           </option>
+           <option value="640">640 :
+            デザインモール
+           </option>
+           <option value="641">641 :
+            フラットルーフ割付図
+           </option>
+           <option value="642">642 :
+            インテリア取付指示書（カーテン）
+           </option>
+           <option value="643">643 :
+            インテリア取付指示書（照明）
+           </option>
+           <option value="644">644 :
+            インテリア取付指示書（エアコン）
+           </option>
+           <option value="645">645 :
+            インテリア取付指示書（家具） 
+           </option>
+           <option value="650">650 :
+            SJ.筋違図面(設計)
+           </option>
+           <option value="651">651 :
+            SJD.壁量･小屋裏換気計
+           </option>
+           <option value="652">652 :
+            Ｎ値計算書
+           </option>
+           <option value="653">653 :
+            立面図(仕様書付)
+           </option>
+           <option value="654">654 :
+            平面図(仕様書付)
+           </option>
+           <option value="655">655 :
+            耐震下見チェック表兼加工依頼書
+           </option>
+           <option value="656">656 :
+            敷地状況確認シート
+           </option>
+           <option value="657">657 :
+            仮設計画配置図
+           </option>
+           <option value="658">658 :
+            水道発注書
+           </option>
+           <option value="659">659 :
+            オリジナル製品発注図面リスト
+           </option>
+           <option value="660">660 :
+            壁パネル割付図
+           </option>
+           <option value="661">661 :
+            天井パネル割付図
+           </option>
+           <option value="662">662 :
+            小屋壁パネル割付図
+           </option>
+           <option value="663">663 :
+            屋根パネル割付図
+           </option>
+           <option value="664">664 :
+            内部耐力壁指示図
+           </option>
+           <option value="665">665 :
+            外断熱材割付図
+           </option>
+           <option value="666">666 :
+            帯合板割付図
+           </option>
+           <option value="667">667 :
+            頭つなぎ割付図
+           </option>
+           <option value="668">668 :
+            確認申請用図面
+           </option>
+           <option value="669">669 :
+            壁線区画図
+           </option>
+           <option value="670">670 :
+            デザインモール
+           </option>
+           <option value="671">671 :
+            外壁帯・タレ壁モール
+           </option>
+           <option value="672">672 :
+            邸別マニュアル                
+           </option>
+           <option value="673">673 :
+            本体設定、ﾀﾞﾝﾊﾟｰﾉｯﾁ表
+           </option>
+           <option value="674">674 :
+            金物【工事用】
+           </option>
+           <option value="675">675 :
+            土台・梁伏せ図【設計用】
+           </option>
+           <option value="676">676 :
+            性能表示構造計算書【設計用】　
+           </option>
+           <option value="677">677 :
+            野地割付図面
+           </option>
+           <option value="678">678 :
+            図書チェック１
+           </option>
+           <option value="679">679 :
+            図書チェック２
+           </option>
+           <option value="680">680 :
+            筋交い・下地指示図面
+           </option>
+           <option value="681">681 :
+            土間床暖房パネルパターン図
+           </option>
+           <option value="682">682 :
+            外壁下地割付図
+           </option>
+           <option value="683">683 :
+            外壁胴縁割付図
+           </option>
+           <option value="684">684 :
+            サイディング割付図
+           </option>
+           <option value="685">685 :
+            小屋壁下地割付図
+           </option>
+           <option value="686">686 :
+            小屋壁胴縁割付図
+           </option>
+           <option value="687">687 :
+            現場胴縁
+           </option>
+           <option value="688">688 :
+            現場下地
+           </option>
+           <option value="689">689 :
+            胴縁図
+           </option>
+           <option value="690">690 :
+            セントラル換気ユニット設定一覧表
+           </option>
+           <option value="691">691 :
+            雨樋割付立面図
+           </option>
+           <option value="692">692 :
+            回路図面
+           </option>
+           <option value="693">693 :
+            換気ダクト図面(i-cube)
+           </option>
+           <option value="694">694 :
+            TEL配管経路図面
+           </option>
+           <option value="695">695 :
+            配線経路図面
+           </option>
+           <option value="696">696 :
+            エアコン経路図面
+           </option>
+           <option value="697">697 :
+            エアコン経路図面（RAY）
+           </option>
+           <option value="698">698 :
+            軒天サイディング
+           </option>
+           <option value="699">699 :
+            地盤改良伏図（耐震）
+           </option>
+           <option value="700">700 :
+            インテリア発注添付書類
+           </option>
+           <option value="701">701 :
+            オリジナル床暖房
+           </option>
+           <option value="702">702 :
+            住設明細
+           </option>
+           <option value="703">703 :
+            お客様データ表（本社管理用）
+           </option>
+           <option value="704">704 :
+            契約書
+           </option>
+           <option value="705">705 :
+            インテリア商品一覧
+           </option>
+           <option value="706">706 :
+            インテリアアフター書類
+           </option>
+           <option value="707">707 :
+            お引き渡し時アンケート
+           </option>
+           <option value="708">708 :
+            設計中間時アンケート
+           </option>
+           <option value="709">709 :
+            工事中間時アンケート
+           </option>
+           <option value="710">710 :
+            データ表・契約書・土地決定書類
+           </option>
+           <option value="711">711 :
+            照明仕様書
+           </option>
+           <option value="712">712 :
+            カーテン仕様書
+           </option>
+           <option value="713">713 :
+            矩計図
+           </option>
+           <option value="714">714 :
+            建物総重量
+           </option>
+           <option value="715">715 :
+            申請水道図面
+           </option>
+           <option value="716">716 :
+            特殊仕様
+           </option>
+           <option value="717">717 :
+            駿河湾沖地震点検記録
+           </option>
+           <option value="718">718 :
+            現場胴縁割付図
+           </option>
+           <option value="719">719 :
+            ｼﾞｮｲﾝﾄｻｲﾃﾞｨﾝｸﾞ割付図
+           </option>
+           <option value="720">720 :
+            腰壁胴縁
+           </option>
+           <option value="721">721 :
+            腰壁ｼﾞｮｲﾝﾄｻｲﾃﾞｨﾝｸﾞ
+           </option>
+           <option value="722">722 :
+            FRP屋根ﾕﾆｯﾄ
+           </option>
+           <option value="723">723 :
+            ﾊﾟﾗﾍﾟｯﾄ壁ﾕﾆｯﾄ
+           </option>
+           <option value="724">724 :
+            ﾊﾟﾗﾍﾟｯﾄ壁ｼﾞｮｲﾝﾄｻｲﾃﾞｨﾝｸﾞ
+           </option>
+           <option value="725">725 :
+            ﾀﾚ壁ﾕﾆｯﾄ
+           </option>
+           <option value="726">726 :
+            住設配置図 
+           </option>
+           <option value="727">727 :
+            銘木発注書 
+           </option>
+           <option value="728">728 :
+            建材発注明細書 
+           </option>
+           <option value="729">729 :
+            外壁ジョイントタイル割付図
+           </option>
+           <option value="730">730 :
+            ガス配管図面
+           </option>
+           <option value="731">731 :
+            PV SF配置図 
+           </option>
+           <option value="732">732 :
+            アルミ土台水切り割付図
+           </option>
+           <option value="733">733 :
+            床養生割付図 
+           </option>
+           <option value="734">734 :
+            外壁パネル割付図
+           </option>
+           <option value="735">735 :
+            日本産業資料（一式）
+           </option>
+           <option value="736">736 :
+            屋根伏図
+           </option>
+           <option value="737">737 :
+            日本産業資料（構造）
+           </option>
+           <option value="738">738 :
+            日本産業資料（下地）
+           </option>
+           <option value="739">739 :
+            電気仕上図
+           </option>
+           <option value="740">740 :
+            日本産業資料（仕上表）
+           </option>
+           <option value="741">741 :
+            屋根詳細図 
+           </option>
+           <option value="742">742 :
+            施工部材納期連絡書
+           </option>
+           <option value="743">743 :
+            住設関連発注業者一覧
+           </option>
+           <option value="744">744 :
+            低炭素建築物：認定申請書
+           </option>
+           <option value="745">745 :
+            低炭素建築物：技術的審査依頼書 
+           </option>
+           <option value="746">746 :
+            PV地上設置結線図
+           </option>
+           <option value="747">747 :
+            窓番号入り図面
+           </option>
+           <option value="748">748 :
+            雨養生「金物・根太」割付図面 
+           </option>
+           <option value="749">749 :
+            破風鼻隠し割付図面 
+           </option>
+           <option value="750">750 :
+            外壁タイルパネル施工図
+           </option>
+           <option value="751">751 :
+            太陽光発電モジュール配線図
+           </option>
+           <option value="752">752 :
+            太陽光発電モジュール計画シート
+           </option>
+           <option value="753">753 :
+            求積図（建物）                
+           </option>
+           <option value="754">754 :
+            立面図・断面図                
+           </option>
+           <option value="755">755 :
+            外部開口部リスト              
+           </option>
+           <option value="756">756 :
+            ｼｯｸﾊｳｽ関係書類（電気図面含）  
+           </option>
+           <option value="757">757 :
+            設計検討書                    
+           </option>
+           <option value="758">758 :
+            地盤調査データ（申請用）
+           </option>
+           <option value="759">759 :
+            改良地盤の許容鉛直支持力検討書
+           </option>
+           <option value="760">760 :
+            地盤沈下、変形にかかわる検討書
+           </option>
+           <option value="761">761 :
+            水平構面図                    
+           </option>
+           <option value="762">762 :
+            構造検討書                    
+           </option>
+           <option value="763">763 :
+            構造計算書（横架材）          
+           </option>
+           <option value="764">764 :
+            構造計算書（基礎）            
+           </option>
+           <option value="765">765 :
+            構造計算書（一式）            
+           </option>
+           <option value="766">766 :
+            免震チェックリスト            
+           </option>
+           <option value="767">767 :
+            免震構造検討シート            
+           </option>
+           <option value="768">768 :
+            地盤調査全体フロー            
+           </option>
+           <option value="769">769 :
+            ボーリング資料                
+           </option>
+           <option value="770">770 :
+            使用構造材料一覧表            
+           </option>
+           <option value="771">771 :
+            耐久性等関係規定              
+           </option>
+           <option value="772">772 :
+            基礎断面図                    
+           </option>
+           <option value="773">773 :
+            基礎・免震装置伏図            
+           </option>
+           <option value="774">774 :
+            鉄骨土台梁伏図                
+           </option>
+           <option value="775">775 :
+            ｽﾄｯﾊﾟｰ改修工事                
+           </option>
+           <option value="776">776 :
+            長期優良住宅：技術的審査申込書
+           </option>
+           <option value="779">779 :
+            設計内容説明書(長期優良認定用)
+           </option>
+           <option value="782">782 :
+            設計内容説明書
+           </option>
+           <option value="783">783 :
+            性能表示仕様書
+           </option>
+           <option value="784">784 :
+            上フランジ図
+           </option>
+           <option value="785">785 :
+            天井野縁割付図面(i-cube)   
+           </option>
+           <option value="786">786 :
+            軒天下地割付図面(i-cube)
+           </option>
+           <option value="787">787 :
+            耐力壁線図・軸組図
+           </option>
+           <option value="788">788 :
+            長期優良住宅等申請用配置図
+           </option>
+           <option value="789">789 :
+            長期優良質疑関連
+           </option>
+           <option value="790">790 :
+            点検履歴
+           </option>
+           <option value="791">791 :
+            リフォーム履歴
+           </option>
+           <option value="792">792 :
+            被災履歴
+           </option>
+           <option value="793">793 :
+            排水経路図面
+           </option>
+           <option value="794">794 :
+            構造詳細図 
+           </option>
+           <option value="795">795 :
+            地盤改良伏図（免震_申請用）
+           </option>
+           <option value="796">796 :
+            地盤改良伏図（免震_施工用）
+           </option>
+           <option value="797">797 :
+            建材明細
+           </option>
+           <option value="798">798 :
+            仕様説明書
+           </option>
+           <option value="799">799 :
+            換気ダクト図面
+           </option>
+           <option value="801">801 :
+            地盤調査報告書
+           </option>
+           <option value="802">802 :
+            基礎選定結果通知書
+           </option>
+           <option value="803">803 :
+            設定外工事見積（積算G回答）
+           </option>
+           <option value="812">812 :
+            敷地調査報告書(写し)
+           </option>
+           <option value="813">813 :
+            現況図
+           </option>
+           <option value="815">815 :
+            水道工事事前調査報告 関連
+           </option>
+           <option value="816">816 :
+            ガス工事事前調査報告 関連
+           </option>
+           <option value="818">818 :
+            屋外配管経路図および別途工事見積
+           </option>
+           <option value="826">826 :
+            御見積書・工事明細
+           </option>
+           <option value="829">829 :
+            水道設備図面
+           </option>
+           <option value="831">831 :
+            太陽光発電モジュール配線図
+           </option>
+           <option value="832">832 :
+            [ST]STOPチェック
+           </option>
+           <option value="833">833 :
+            敷地測点写真
+           </option>
+           <option value="834">834 :
+            （お客様CD用）内部耐力壁指示図
+           </option>
+           <option value="841">841 :
+            【メンテ】10年点検ﾁｪｯｸｼｰﾄ
+           </option>
+           <option value="850">850 :
+            カーテン生地仕上表
+           </option>
+           <option value="851">851 :
+            電気図面連絡表（承認準備用）
+           </option>
+           <option value="852">852 :
+            カラー立面図
+           </option>
+           <option value="856">856 :
+            図書チェック１
+           </option>
+           <option value="857">857 :
+            図書チェック２
+           </option>
+           <option value="858">858 :
+            照明プランボード
+           </option>
+           <option value="860">860 :
+            インテリアプランボード（冷暖房）
+           </option>
+           <option value="870">870 :
+            ２ヶ月目訪問関連資料
+           </option>
+           <option value="887">887 :
+            　確認済証および確認申請書　1-6面
+           </option>
+           <option value="888">888 :
+            仕様書付き平面図
+           </option>
+           <option value="890">890 :
+            （お客様CD用）平面図・立面図
+           </option>
+           <option value="891">891 :
+            （お客様CD用）外観カラーパース
+           </option>
+           <option value="892">892 :
+            （お客様CD用）配置図
+           </option>
+           <option value="893">893 :
+            （お客様CD用）電気図面
+           </option>
+           <option value="894">894 :
+            （お客様CD用）柱・筋違入り図面
+           </option>
+           <option value="895">895 :
+            （お客様CD用）基礎図面
+           </option>
+           <option value="896">896 :
+            （お客様CD用）金物図面
+           </option>
+           <option value="897">897 :
+            （お客様CD用）土台・梁伏せ図面
+           </option>
+           <option value="898">898 :
+            （お客様CD用）N値計算書
+           </option>
+           <option value="899">899 :
+            （お客様CD用）壁量・小屋裏換気計算書
+           </option>
+           <option value="900">900 :
+            （お客様CD用）地盤改良・杭伏図
+           </option>
+           <option value="901">901 :
+            （お客様CD用）水道設備図面
+           </option>
+           <option value="902">902 :
+            （お客様CD用）空調・換気設備設計関連
+           </option>
+           <option value="903">903 :
+            （お客様CD用）敷地調査報告書
+           </option>
+           <option value="904">904 :
+            （お客様CD用）地盤調査報告書
+           </option>
+           <option value="905">905 :
+            （お客様CD用）水道事前調査報告書
+           </option>
+           <option value="922">922 :
+            インテリア商品注文書
+           </option>
+           <option value="928">928 :
+            工事届
+           </option>
+           <option value="938">938 :
+            検査報告書（躯体工事の完了時）
+           </option>
+           <option value="939">939 :
+            検査報告書（内装下地張り直前の工事の完了時）
+           </option>
+           <option value="940">940 :
+            検査報告書（竣工時）
+           </option>
+           <option value="941">941 :
+            建設住宅性能評価書
+           </option>
+           <option value="942">942 :
+            検査報告書（基礎配筋工事の完了時）
+           </option>
+           <option value="944">944 :
+            電気工事追加数一覧
+           </option>
+           <option value="946">946 :
+            地盤問合せ回答
+           </option>
+           <option value="963">963 :
+            屋外計画図
+           </option>
+           <option value="966">966 :
+            敷地断面図・求積図（CADデータ）
+           </option>
+           <option value="968">968 :
+            ２年目訪問関連資料
+           </option>
+           <option value="975">975 :
+            区画図
+           </option>
+           <option value="982">982 :
+            i-cube進入車両調査 関連
+           </option>
+           <option value="984">984 :
+            長期優良住宅認定書
+           </option>
+           <option value="988">988 :
+            居住環境の維持及び向上への配慮関係資料
+           </option>
+           <option value="993">993 :
+            長期優良：技術的審査依頼書１面
+           </option>
+           <option value="994">994 :
+            設計性能評価申請書(第四号)１面
+           </option>
+           <option value="995">995 :
+            建設性能評価申請書(第八号)１面
+           </option>
+           <option value="996">996 :
+            認定申請書(長期優良認定用)１面
+           </option>
+           <option value="A87">A87 :
+            プランニングカルテ【グラン・セゾン】
+           </option>
+           <option value="A94">A94 :
+            CAD依頼書（狭小地i-smile）
+           </option>
+           <option value="A96">A96 :
+            水道別途工事概要報告書
+           </option>
+           <option value="A97">A97 :
+            水道事前調査報告書
+           </option>
+           <option value="A98">A98 :
+            給排水概要図
+           </option>
+           <option value="A99">A99 :
+            水道別途工事見積書（事前調査時）
+           </option>
+           <option value="AA0">AA0 :
+            水道別途工事見積（変更）
+           </option>
+           <option value="AA1">AA1 :
+            業者メッセージ添付図面
+           </option>
+           <option value="B04">B04 :
+            積算チェックリスト　相違なし
+           </option>
+           <option value="B06">B06 :
+            プランニングカルテ下書き回答書【グラン・セゾン】
+           </option>
+           <option value="B18">B18 :
+            打ち合わせ用提案資料
+           </option>
+           <option value="B35">B35 :
+            仮設計画配置図（原本）
+           </option>
+           <option value="B54">B54 :
+            設計最終チェック結果
+           </option>
+           <option value="B55">B55 :
+            CADチェック是正内容
+           </option>
+           <option value="B65">B65 :
+            建築確認申請用図書１
+           </option>
+           <option value="B75">B75 :
+            簡易検討結果（法規・壁量）
+           </option>
+           <option value="B76">B76 :
+            未修正項目一覧（仕様書）
+           </option>
+           <option value="B91">B91 :
+            「i-smile」敷地チェック依頼シート
+           </option>
+           <option value="B94">B94 :
+            「HUGme」敷地チェック依頼シート
+           </option>
+           <option value="BA2">BA2 :
+            材料調達困難による代替製品使用のお知らせ
+           </option>
+           <option value="C03">C03 :
+            建築工事請負仮契約書(電子署名済)
+           </option>
+           <option value="C12">C12 :
+            建築工事請負契約書(電子署名済)
+           </option>
+           <option value="C27">C27 :
+            工事着手御承諾書(電子署名済)
+           </option>
+           <option value="C30">C30 :
+            追加変更（大）(電子署名済)
+           </option>
+           <option value="C41">C41 :
+            事前承諾書(電子署名済)
+           </option>
+           <option value="C52">C52 :
+            外皮性能計算書（EXCEL）
+           </option>
+           <option value="C53">C53 :
+            仕様書（一次エネルギー）（EXCEL）
+           </option>
+           <option value="C62">C62 :
+            CAD依頼書【i-smile＋専用】
+           </option>
+           <option value="C65">C65 :
+            未決定・未修正・廃番項目一覧(仕様書)
+           </option>
+           <option value="C76">C76 :
+            許認可関係資料（一式）
+           </option>
+           <option value="C88">C88 :
+            構造図書（構造図一式）
+           </option>
+           <option value="C89">C89 :
+            構造図書（構造計算書一式）
+           </option>
+           <option value="C90">C90 :
+            構造図書（構造参考資料一式）
+           </option>
+           <option value="C91">C91 :
+            確認申請関連図書（構造図一式）
+           </option>
+           <option value="C92">C92 :
+            確認申請関連図書（構造計算書一式）
+           </option>
+           <option value="C93">C93 :
+            確認申請関連図書（構造参考資料一式）
+           </option>
+           <option value="C97">C97 :
+            【設計用】プランニングカルテ
+           </option>
+           <option value="C98">C98 :
+            プランニングカルテ下書き回答書【設計用】
+           </option>
+           <option value="CB7">CB7 :
+            CAD依頼書【HUGme専用】
+           </option>
+           <option value="D01">D01 :
+            施工連絡表 その他建材
+           </option>
+           <option value="D02">D02 :
+            施工連絡表 設定外見積、カタログ発注
+           </option>
+           <option value="D03">D03 :
+            施工連絡表 新オリジナル建具
+           </option>
+           <option value="D04">D04 :
+            施工連絡表 建具（アルエ）
+           </option>
+           <option value="D05">D05 :
+            施工連絡表 建具（吊り込み）
+           </option>
+           <option value="D06">D06 :
+            施工連絡表 畳 (全)
+           </option>
+           <option value="D08">D08 :
+            施工連絡表 サッシ
+           </option>
+           <option value="D09">D09 :
+            施工連絡表 三和シャッター
+           </option>
+           <option value="D10">D10 :
+            施工連絡表 防煙垂れ壁ガラス工事
+           </option>
+           <option value="D11">D11 :
+            施工連絡表 免震鉄骨建方
+           </option>
+           <option value="D12">D12 :
+            施工連絡表 基礎
+           </option>
+           <option value="D13">D13 :
+            施工連絡表 免震化粧ブロック
+           </option>
+           <option value="D14">D14 :
+            施工連絡表 足場
+           </option>
+           <option value="D15">D15 :
+            施工連絡表 屋内足場
+           </option>
+           <option value="D17">D17 :
+            施工連絡表 クレーン
+           </option>
+           <option value="D19">D19 :
+            施工連絡表 板金
+           </option>
+           <option value="D20">D20 :
+            施工連絡表 板金屋根材料（フラットルーフ）
+           </option>
+           <option value="D21">D21 :
+            施工連絡表 屋根板金
+           </option>
+           <option value="D22">D22 :
+            施工連絡表 屋根（スレート）
+           </option>
+           <option value="D23">D23 :
+            施工連絡表 太陽光発電システム取付
+           </option>
+           <option value="D24">D24 :
+            施工連絡表 フラットルーフ
+           </option>
+           <option value="D25">D25 :
+            施工連絡表 左官
+           </option>
+           <option value="D27">D27 :
+            施工連絡表 タイル
+           </option>
+           <option value="D28">D28 :
+            施工連絡表 外壁タイル
+           </option>
+           <option value="D29">D29 :
+            施工連絡表 エコカラット （メーカ）
+           </option>
+           <option value="D31">D31 :
+            施工連絡表 吹付
+           </option>
+           <option value="D33">D33 :
+            施工連絡表 クロス
+           </option>
+           <option value="D34">D34 :
+            施工連絡表 電気 ２
+           </option>
+           <option value="D35">D35 :
+            施工連絡表 水道
+           </option>
+           <option value="D36">D36 :
+            施工連絡表 住設（松下加熱機器）
+           </option>
+           <option value="D37">D37 :
+            施工連絡表 セキスイユニットバス
+           </option>
+           <option value="D38">D38 :
+            施工連絡表 住設
+           </option>
+           <option value="D39">D39 :
+            施工連絡表 特殊工事
+           </option>
+           <option value="D40">D40 :
+            施工連絡表 住設（その他）
+           </option>
+           <option value="D41">D41 :
+            施工連絡表 住設（松下製）
+           </option>
+           <option value="D42">D42 :
+            施工連絡表 住設（炉）
+           </option>
+           <option value="D43">D43 :
+            施工連絡表 住設（長府製）
+           </option>
+           <option value="D44">D44 :
+            施工連絡表 住設（リンナイ）
+           </option>
+           <option value="D45">D45 :
+            施工連絡表 住設（ヤンマー）
+           </option>
+           <option value="D46">D46 :
+            施工連絡表 住設（はしご）
+           </option>
+           <option value="D47">D47 :
+            施工連絡表 掃除
+           </option>
+           <option value="D48">D48 :
+            施工連絡表 住設（丸八分）
+           </option>
+           <option value="D49">D49 :
+            施工連絡表 住設（三菱製 ボイラー）
+           </option>
+           <option value="D50">D50 :
+            施工連絡表 住設（エクステリア）
+           </option>
+           <option value="D51">D51 :
+            施工連絡表 住設（タカラ）
+           </option>
+           <option value="D52">D52 :
+            施工連絡表 住設（蓄電システム設置用部材）
+           </option>
+           <option value="D53">D53 :
+            施工連絡表 防水
+           </option>
+           <option value="D54">D54 :
+            施工連絡表 浄化槽
+           </option>
+           <option value="D58">D58 :
+            施工連絡表 サイディング
+           </option>
+           <option value="D60">D60 :
+            施工連絡表 敷鉄板
+           </option>
+           <option value="D61">D61 :
+            施工連絡表 大工
+           </option>
+           <option value="D62">D62 :
+            施工連絡表 チューター大工
+           </option>
+           <option value="D64">D64 :
+            施工連絡表 地盤改良工事
+           </option>
+           <option value="D65">D65 :
+            施工連絡表 ユニット鉄筋
+           </option>
+           <option value="D68">D68 :
+            施工連絡表 セコム
+           </option>
+           <option value="D69">D69 :
+            施工連絡表 住設（ダイキン）
+           </option>
+           <option value="D70">D70 :
+            施工連絡表 住設（クリナップ）
+           </option>
+           <option value="D79">D79 :
+            施工連絡表 屋根
+           </option>
+           <option value="D83">D83 :
+            施工連絡表 床暖房エアコン
+           </option>
+           <option value="D84">D84 :
+            施工連絡表 エアコン
+           </option>
+           <option value="D85">D85 :
+            施工連絡表 ソーラーカーポート（太陽光）
+           </option>
+           <option value="D86">D86 :
+            施工連絡表 蓄電池運搬搬入
+           </option>
+           <option value="E40">E40 :
+            確認申請関連図書（意匠）
+           </option>
+           <option value="E41">E41 :
+            確認申請関連図書（構造）
+           </option>
+           <option value="E54">E54 :
+            積算チェックリスト（加工依頼後）
+           </option>
+           <option value="E68">E68 :
+            ベース下コンクリート図面
+           </option>
+           <option value="E69">E69 :
+            業者見積依頼（履歴）
+           </option>
+           <option value="E78">E78 :
+            【旧依頼分】水道工事事前調査報告 関連
+           </option>
+           <option value="E79">E79 :
+            【旧依頼分】水道別途工事概要報告書
+           </option>
+           <option value="E80">E80 :
+            【旧依頼分】水道事前調査報告書
+           </option>
+           <option value="E81">E81 :
+            【旧依頼分】給排水概要図
+           </option>
+           <option value="E82">E82 :
+            【旧依頼分】水道別途工事見積書（事前調査時）
+           </option>
+           <option value="E84">E84 :
+            積算チェックリスト（加工依頼後）見積漏れなし
+           </option>
+           <option value="E98">E98 :
+            省エネ基準適合性に関する説明書
+           </option>
+           <option value="EA2">EA2 :
+            積算チェックリスト(営業・設計確認済)(加工依頼前)
+           </option>
+           <option value="EA3">EA3 :
+            積算チェックリスト(営業・設計確認済)(加工依頼後)
+           </option>
+           <option value="F80">F80 :
+            広告用建物図面
+           </option>
+           <option value="H11">H11 :
+            現金取得者向け新築対象住宅証明書
+           </option>
+           <option value="J08">J08 :
+            地盤問い合わせ用紙（メール送信時）
+           </option>
+           <option value="J11">J11 :
+            設計担当用（地盤調査報告書）
+           </option>
+           <option value="J13">J13 :
+            敷地断面図・求積図
+           </option>
+           <option value="J16">J16 :
+            地盤調査サマリ
+           </option>
+           <option value="J18">J18 :
+            SWSデータ
+           </option>
+           <option value="J23">J23 :
+            混構造地盤改良判定結果通知書
+           </option>
+           <option value="J37">J37 :
+            測定点プロット図（申請用）
+           </option>
+           <option value="J38">J38 :
+            長期鉛直軸力図
+           </option>
+           <option value="J39">J39 :
+            地盤改良伏図（下書き）
+           </option>
+           <option value="J40">J40 :
+            枠組基礎図面（下書き）
+           </option>
+           <option value="J51">J51 :
+            設計検討書（i-foundation用）
+           </option>
+           <option value="J53">J53 :
+            カラー配置図（測定点入り）
+           </option>
+           <option value="J59">J59 :
+            災害リスク情報（洪水・内水氾濫）
+           </option>
+           <option value="K21">K21 :
+            工事契約書(解体)
+           </option>
+           <option value="K22">K22 :
+            工事契約書(一次外構)
+           </option>
+           <option value="K24">K24 :
+            工事契約書(二次外構)
+           </option>
+           <option value="K25">K25 :
+            工事契約書(カーテン)
+           </option>
+           <option value="K30">K30 :
+            [保険同等]住宅瑕疵担保責任保険法人検査実施確認書
+           </option>
+           <option value="K43">K43 :
+            現場造作バルコニー　下地合板内法寸法図
+           </option>
+           <option value="K44">K44 :
+            壁パネル断熱材レイアウト図
+           </option>
+           <option value="K45">K45 :
+            天井パネル断熱材レイアウト図
+           </option>
+           <option value="K48">K48 :
+            仮設計画配置図（i-palette）
+           </option>
+           <option value="K50">K50 :
+            ﾊﾟﾗﾍﾟｯﾄ壁ｼﾞｮｲﾝﾄﾀｲﾙ
+           </option>
+           <option value="K53">K53 :
+            拾い明細表（板金後材配送）
+           </option>
+           <option value="K56">K56 :
+            腰壁天端サイディング
+           </option>
+           <option value="K60">K60 :
+            設定外工事履歴
+           </option>
+           <option value="K62">K62 :
+            耐震補強下見写真
+           </option>
+           <option value="K63">K63 :
+            【水道】発注書添付資料一覧
+           </option>
+           <option value="K66">K66 :
+            プレカットデータ（ZIP）
+           </option>
+           <option value="K67">K67 :
+            拾いデータ（ZIP）
+           </option>
+           <option value="K70">K70 :
+            クロス明細表
+           </option>
+           <option value="K73">K73 :
+            IK-1納入依頼書
+           </option>
+           <option value="KF3">KF3 :
+            （仮）仮設計画配置図
+           </option>
+           <option value="KF4">KF4 :
+            （仮）仮設計画配置図（i-palette）
+           </option>
+           <option value="M01">M01 :
+            【メンテ】メンテ受注履歴
+           </option>
+           <option value="P01">P01 :
+            重要事項・受託契約書（設計業務・工事監理業務）
+           </option>
+           <option value="P08">P08 :
+            配置図(DXF)
+           </option>
+           <option value="P09">P09 :
+            確認申請図書一式(DXF)
+           </option>
+           <option value="P10">P10 :
+            基礎図面(DXF)
+           </option>
+           <option value="P11">P11 :
+            電気図面(DXF)
+           </option>
+           <option value="P12">P12 :
+            電気拾いデータ
+           </option>
+           <option value="P13">P13 :
+            電気図面依頼
+           </option>
+           <option value="P15">P15 :
+            CAD図面(ご案内用)
+           </option>
+           <option value="P16">P16 :
+            長期優良住宅建築等計画に係る技術的審査適合書
+           </option>
+           <option value="P17">P17 :
+            低炭素建築物新築等計画に係る技術的審査適合書
+           </option>
+           <option value="P18">P18 :
+            長期優良住宅建築等計画に係る技術的審査適合書（変更）
+           </option>
+           <option value="P19">P19 :
+            低炭素建築物新築等計画に係る技術的審査適合書（変更）
+           </option>
+           <option value="P20">P20 :
+            BELS評価書（変更）
+           </option>
+           <option value="P21">P21 :
+             建設住宅性能評価書（変更） 
+           </option>
+           <option value="P23">P23 :
+            プランニングカルテ
+           </option>
+           <option value="P24">P24 :
+            プランニングカルテ【枠組】
+           </option>
+           <option value="P25">P25 :
+            カラー配置図(お客様用)
+           </option>
+           <option value="P26">P26 :
+            スケジュールアプリ内公開帳票
+           </option>
+           <option value="P28">P28 :
+            電気図面関連資料
+           </option>
+           <option value="P29">P29 :
+            平立配置図DXFデータ
+           </option>
+           <option value="P33">P33 :
+            インテリアパース
+           </option>
+           <option value="P35">P35 :
+            屋外給排水別途工事見積チェックリスト
+           </option>
+           <option value="P36">P36 :
+            屋外配管経路図
+           </option>
+           <option value="P37">P37 :
+            水道別途工事見積書（屋外配管経路図作成時）
+           </option>
+           <option value="P38">P38 :
+            屋外配管経路図作成時その他資料１
+           </option>
+           <option value="P39">P39 :
+            屋外配管経路図作成時その他資料２
+           </option>
+           <option value="P40">P40 :
+            屋外配管経路図作成時その他資料３
+           </option>
+           <option value="P41">P41 :
+            【旧依頼分】屋外配管経路図および作成依頼書
+           </option>
+           <option value="P42">P42 :
+            【旧依頼分】屋外給排水別途工事見積チェックリスト
+           </option>
+           <option value="P43">P43 :
+            【旧依頼分】屋外配管経路図
+           </option>
+           <option value="P44">P44 :
+            【旧依頼分】水道別途工事見積書（屋外配管経路図作成時）
+           </option>
+           <option value="P45">P45 :
+            【旧依頼分】屋外配管経路図作成時その他資料１
+           </option>
+           <option value="P46">P46 :
+            【旧依頼分】屋外配管経路図作成時その他資料２
+           </option>
+           <option value="P47">P47 :
+            【旧依頼分】屋外配管経路図作成時その他資料３
+           </option>
+           <option value="P48">P48 :
+            屋外配管経路図(DXF)
+           </option>
+           <option value="P49">P49 :
+            【旧依頼分】屋外配管経路図(DXF)
+           </option>
+           <option value="P50">P50 :
+            プランニングカルテ下書き回答書【軸組】
+           </option>
+           <option value="P51">P51 :
+            プランニングカルテ下書き回答書【枠組】
+           </option>
+           <option value="P65">P65 :
+            設計ご提案資料
+           </option>
+           <option value="P72">P72 :
+            回路図面（加工依頼前確認用）
+           </option>
+           <option value="P73">P73 :
+            認定申請書（長期優良認定用）２面～等
+           </option>
+           <option value="P75">P75 :
+            設計最終チェック依頼書
+           </option>
+           <option value="P76">P76 :
+            iCADデータ
+           </option>
+           <option value="P79">P79 :
+            CAD図面（比較）
+           </option>
+           <option value="PA7">PA7 :
+            加工依頼後構造計算データ
+           </option>
+           <option value="PA8">PA8 :
+            加工ストップ依頼書
+           </option>
+           <option value="PA9">PA9 :
+            図書作成依頼書
+           </option>
+           <option value="PB1">PB1 :
+            【フラット35】ZEH資料
+           </option>
+           <option value="PB6">PB6 :
+            CAD依頼(SRS送信控え)
+           </option>
+           <option value="PB7">PB7 :
+            建設住宅性能評価申請図書（一式）
+           </option>
+           <option value="PB8">PB8 :
+            断面図
+           </option>
+           <option value="PB9">PB9 :
+            申請用立面図
+           </option>
+           <option value="PC4">PC4 :
+            追加参考プラン
+           </option>
+           <option value="Q01">Q01 :
+            天井パネルモルタルレイアウト
+           </option>
+           <option value="Q02">Q02 :
+            クロス明細表(部屋別貼㎡)
+           </option>
+           <option value="Q03">Q03 :
+            係留ポール図面
+           </option>
+           <option value="Q04">Q04 :
+            FRP梱包荷姿
+           </option>
+           <option value="Q05">Q05 :
+            現場検査チェックシート
+           </option>
+           <option value="Q06">Q06 :
+            おもり伏図
+           </option>
+           <option value="Q07">Q07 :
+            帯ケイカル板割付図
+           </option>
+           <option value="Q08">Q08 :
+            壁パネルラフ図
+           </option>
+           <option value="Q09">Q09 :
+            レンジフードダクト図面
+           </option>
+           <option value="Q10">Q10 :
+            サッシ仕様一覧
+           </option>
+           <option value="Q11">Q11 :
+            建築確認申請用図書2 -1
+           </option>
+           <option value="Q12">Q12 :
+            建築確認申請用図書2 -2
+           </option>
+           <option value="Q13">Q13 :
+            建築確認申請用図書2 -3
+           </option>
+           <option value="Q14">Q14 :
+            建築確認申請用図書1(基礎図面)
+           </option>
+           <option value="Q15">Q15 :
+            建築確認申請用図書1(水道設備)
+           </option>
+           <option value="Q16">Q16 :
+            配線経路図(分岐回路)
+           </option>
+           <option value="Q17">Q17 :
+            PVケラバ板金割付図
+           </option>
+           <option value="Q18">Q18 :
+            PVケラバ板金拾い部材一覧
+           </option>
+           <option value="Q19">Q19 :
+            斜線検討
+           </option>
+           <option value="Q20">Q20 :
+            現場検査シート(配筋検査)
+           </option>
+           <option value="Q25">Q25 :
+            分電盤ラベル
+           </option>
+           <option value="Q26">Q26 :
+            ネームスイッチラベル
+           </option>
+           <option value="Q28">Q28 :
+            フローリング割付図
+           </option>
+           <option value="S04">S04 :
+            現金取得者向け新築対象住宅証明書審査申請書
+           </option>
+           <option value="S06">S06 :
+            ゼロチェックシート
+           </option>
+           <option value="S10">S10 :
+            ZEH申請用図書
+           </option>
+           <option value="S25">S25 :
+            BELS評価申請書（確認サービス）
+           </option>
+           <option value="S26">S26 :
+            BELS掲載承諾書（確認サービス）
+           </option>
+           <option value="S59">S59 :
+            BELS評価申請書（ハウスプラス）
+           </option>
+           <option value="S60">S60 :
+            BELS掲載承諾書（ハウスプラス）
+           </option>
+           <option value="S61">S61 :
+            BELS評価申請書（ERI）
+           </option>
+           <option value="S62">S62 :
+            BELS掲載承諾書（ERI)
+           </option>
+           <option value="S64">S64 :
+            BELS評価書
+           </option>
+           <option value="S70">S70 :
+            （申請用）分電盤図
+           </option>
+           <option value="S72">S72 :
+            設計性能評価申請書（変更）
+           </option>
+           <option value="S73">S73 :
+            長期優良：技術的審査依頼書（変更）
+           </option>
+           <option value="S74">S74 :
+            低炭素建築物：技術的審査依頼書（変更）
+           </option>
+           <option value="S75">S75 :
+            BELS評価申請書（変更）
+           </option>
+           <option value="S76">S76 :
+            耐震補強工事指示図面
+           </option>
+           <option value="S79">S79 :
+            設計住宅性能評価書（変更）
+           </option>
+           <option value="S83">S83 :
+            壁パネル立面図
+           </option>
+           <option value="S86">S86 :
+            BELS申請図書（一式）
+           </option>
+           <option value="S87">S87 :
+            現金取得者向け新築対象住宅証明書審査申請図書（一式）
+           </option>
+           <option value="S88">S88 :
+            性能表示 自己評価書(お客様確認印受領前)
+           </option>
+           <option value="S89">S89 :
+            [ST]構造事前検討
+           </option>
+           <option value="S90">S90 :
+            [ST]構造事前検討（ダクトあり）
+           </option>
+           <option value="S91">S91 :
+            構造計算データ
+           </option>
+           <option value="S93">S93 :
+            CAD図面（タブレット用）
+           </option>
+           <option value="S95">S95 :
+            A98_TY14_構造計算書
+           </option>
+           <option value="S98">S98 :
+            ALVS検討図面
+           </option>
+           <option value="SA6">SA6 :
+            BELS申請図書（変更）
+           </option>
+           <option value="SA7">SA7 :
+            省エネ性能ラベル（BELS）
+           </option>
+           <option value="SA8">SA8 :
+            BELSプレート
+           </option>
+           <option value="SA9">SA9 :
+            BELSシール
+           </option>
+           <option value="Z01">Z01 :
+            床暖房（旧）
+           </option>
+           <option value="Z02">Z02 :
+            根太（旧）
+           </option>
+    </select>
+
+    <div id="output"></div>
+
+    <script>
+        window.addEventListener('DOMContentLoaded', function() {
+            // Get the select element
+            const selectElement = document.getElementById('mySelect');
+            const outputDiv = document.getElementById('output');
+            let csvContent = "data:text/csv;charset=utf-8,";
+
+            // Add CSV headers
+            csvContent += "Value,Text\n";
+
+            // Convert the options to an array and iterate over them
+            Array.from(selectElement.options).forEach(option => {
+                // Extract the data in the desired format
+                const value = `"${option.value}"`; // Enclose value in double quotes
+                const text = option.text.split(' : ')[1];
+                const extractedData = `${value},"${text}"`; // Enclose text in double quotes
+
+                // Append the extracted data to the CSV content
+                csvContent += extractedData + "\n";
+
+                // Display the extracted data
+                const p = document.createElement('p');
+                p.textContent = `${value} : ${text}`;
+                outputDiv.appendChild(p);
+            });
+
+            // Remove all options from the select element
+            selectElement.innerHTML = '';
+
+            // Create a download link and trigger the download
+            const encodedUri = encodeURI(csvContent);
+            const link = document.createElement('a');
+            link.setAttribute('href', encodedUri);
+            link.setAttribute('download', 'options.csv');
+            document.body.appendChild(link); // Required for FF
+
+            link.click();
+            document.body.removeChild(link); // Clean up
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+                <!-- <v-col xs="12" sm="4" md="4" >
+                 <v-autocomplete outlined dense style="font-family: Poppins-Regular;border-radius:0%" label="Filing Code" :color="themeColor"
+                     :items="FilingMaster" item-text="ZUMEN_TITLE_NAME" item-value="HRD_FILING_CODE" clearable>
+                    <template slot="item" slot-scope="{ item }">
+                     <v-list>
+                      <v-list-item>
+                        <v-list-item-content>
+                            <h5>{{item.HRD_FILING_CODE }} - {{item.ZUMEN_TITLE_NAME}} ({{item.ZUMEN_TITLE_ID}})</h5>
+                        </v-list-item-content>
+                      </v-list-item>
+                     </v-list>
+                    </template>
+                 </v-autocomplete>
+                </v-col> -->
